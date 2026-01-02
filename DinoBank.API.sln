@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DinoBank.API", "DinoBank.API\DinoBank.API.csproj", "{58A82A5F-B857-4E74-A470-EA5F95CA5B42}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DinoBank.Domain", "DinoBank.Domain\DinoBank.Domain.csproj", "{110356F0-48FC-4C0E-BDE4-BB2E547D5790}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DinoBank.Persistence", "DinoBank.Persistence\DinoBank.Persistence.csproj", "{355146F9-2F33-4432-8F6A-30AD7C261681}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{58A82A5F-B857-4E74-A470-EA5F95CA5B42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58A82A5F-B857-4E74-A470-EA5F95CA5B42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58A82A5F-B857-4E74-A470-EA5F95CA5B42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58A82A5F-B857-4E74-A470-EA5F95CA5B42}.Release|Any CPU.Build.0 = Release|Any CPU
+		{110356F0-48FC-4C0E-BDE4-BB2E547D5790}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{110356F0-48FC-4C0E-BDE4-BB2E547D5790}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{110356F0-48FC-4C0E-BDE4-BB2E547D5790}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{110356F0-48FC-4C0E-BDE4-BB2E547D5790}.Release|Any CPU.Build.0 = Release|Any CPU
+		{355146F9-2F33-4432-8F6A-30AD7C261681}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{355146F9-2F33-4432-8F6A-30AD7C261681}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{355146F9-2F33-4432-8F6A-30AD7C261681}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{355146F9-2F33-4432-8F6A-30AD7C261681}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F5E3F0F7-0BD6-4E2E-B11F-27AC15DC6DFA}
+	EndGlobalSection
+EndGlobal
